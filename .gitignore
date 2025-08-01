@@ -1,1 +1,4 @@
 ./vscode
+
+# Ignore SAM CLI pipeline config
+.aws-sam/
