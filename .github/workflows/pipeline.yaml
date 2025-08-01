@@ -12,7 +12,7 @@ env:
   PROD_ARTIFACTS_BUCKET: todo-infrastructure
   PROD_REGION: eu-central-1
   SAM_TEMPLATE: template.yaml
-  PROD_ARTIFACTS_PREFIX: sam-artifacts/
+  PROD_ARTIFACTS_PREFIX: sam-artifacts
 
 permissions:
   id-token: write
